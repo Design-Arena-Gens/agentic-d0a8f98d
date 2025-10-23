@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GLH Design Studio - Professional Architecture & Design</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="cursor-outline" id="cursorOutline"></div>
+    
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="#home">GLH<span class="logo-dot">.</span></a>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#work" class="nav-link">Work</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero-section">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="line">Creating Spaces</span>
+                    <span class="line">That Inspire</span>
+                </h1>
+                <p class="hero-subtitle">Architecture & Interior Design Excellence</p>
+                <div class="hero-buttons">
+                    <a href="#work" class="btn btn-primary">View Our Work</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">01</span>
+                <h2 class="section-title">About Us</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Designing Tomorrow's Spaces Today</h3>
+                    <p>We are a multidisciplinary design studio specializing in architecture, interior design, and spatial planning. Our approach combines innovative thinking with timeless design principles to create spaces that are both functional and inspiring.</p>
+                    <p>With over 15 years of experience, we've completed projects ranging from residential homes to commercial complexes, each one reflecting our commitment to excellence and attention to detail.</p>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <span class="stat-number">150+</span>
+                            <span class="stat-label">Projects Completed</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">25+</span>
+                            <span class="stat-label">Awards Won</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">100%</span>
+                            <span class="stat-label">Client Satisfaction</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="images/about.jpg" alt="Modern architectural design studio workspace" onerror="this.src='https://placehold.co/600x800/1a1a1a/ffffff?text=About+Us'">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="work" class="work-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">02</span>
+                <h2 class="section-title">Our Work</h2>
+            </div>
+            <div class="work-grid">
+                <div class="work-item" data-category="residential">
+                    <div class="work-image">
+                        <img src="images/project1.jpg" alt="Modern residential architecture with glass facade" onerror="this.src='https://placehold.co/800x600/1a1a1a/ffffff?text=Project+1'">
+                        <div class="work-overlay">
+                            <div class="work-info">
+                                <h3>Modern Villa</h3>
+                                <p>Residential Architecture</p>
+                                <a href="#" class="work-link">View Project →</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="work-item" data-category="commercial">
+                    <div class="work-image">
+                        <img src="images/project2.jpg" alt="Contemporary commercial building design" onerror="this.src='https://placehold.co/800x600/1a1a1a/ffffff?text=Project+2'">
+                        <div class="work-overlay">
+                            <div class="work-info">
+                                <h3>Corporate Headquarters</h3>
+                                <p>Commercial Design</p>
+                                <a href="#" class="work-link">View Project →</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="work-item" data-category="interior">
+                    <div class="work-image">
+                        <img src="images/project3.jpg" alt="Luxury interior design with modern furniture" onerror="this.src='https://placehold.co/800x600/1a1a1a/ffffff?text=Project+3'">
+                        <div class="work-overlay">
+                            <div class="work-info">
+                                <h3>Luxury Penthouse</h3>
+                                <p>Interior Design</p>
+                                <a href="#" class="work-link">View Project →</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="work-item" data-category="residential">
+                    <div class="work-image">
+                        <img src="images/project4.jpg" alt="Sustainable residential architecture" onerror="this.src='https://placehold.co/800x600/1a1a1a/ffffff?text=Project+4'">
+                        <div class="work-overlay">
+                            <div class="work-info">
+                                <h3>Eco House</h3>
+                                <p>Sustainable Design</p>
+                                <a href="#" class="work-link">View Project →</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="work-item" data-category="commercial">
+                    <div class="work-image">
+                        <img src="images/project5.jpg" alt="Modern retail space design" onerror="this.src='https://placehold.co/800x600/1a1a1a/ffffff?text=Project+5'">
+                        <div class="work-overlay">
+                            <div class="work-info">
+                                <h3>Retail Space</h3>
+                                <p>Commercial Interior</p>
+                                <a href="#" class="work-link">View Project →</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="work-item" data-category="interior">
+                    <div class="work-image">
+                        <img src="images/project6.jpg" alt="Contemporary office interior design" onerror="this.src='https://placehold.co/800x600/1a1a1a/ffffff?text=Project+6'">
+                        <div class="work-overlay">
+                            <div class="work-info">
+                                <h3>Creative Office</h3>
+                                <p>Workspace Design</p>
+                                <a href="#" class="work-link">View Project →</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">03</span>
+                <h2 class="section-title">Services</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                            <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                        </svg>
+                    </div>
+                    <h3>Architecture</h3>
+                    <p>Comprehensive architectural design services from concept to completion, creating innovative and sustainable structures.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                            <line x1="9" y1="3" x2="9" y2="21"></line>
+                        </svg>
+                    </div>
+                    <h3>Interior Design</h3>
+                    <p>Transforming spaces with thoughtful interior design that balances aesthetics, functionality, and comfort.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                            <polyline points="2 17 12 22 22 17"></polyline>
+                            <polyline points="2 12 12 17 22 12"></polyline>
+                        </svg>
+                    </div>
+                    <h3>Space Planning</h3>
+                    <p>Strategic space planning solutions that optimize flow, functionality, and user experience.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <polyline points="12 6 12 12 16 14"></polyline>
+                        </svg>
+                    </div>
+                    <h3>Project Management</h3>
+                    <p>End-to-end project management ensuring timely delivery and quality execution of every detail.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                            <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                            <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                        </svg>
+                    </div>
+                    <h3>3D Visualization</h3>
+                    <p>Photorealistic 3D renderings and virtual tours bringing designs to life before construction begins.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                            <path d="M2 17l10 5 10-5M2 12l10 5 10-5"></path>
+                        </svg>
+                    </div>
+                    <h3>Consultation</h3>
+                    <p>Expert consultation services providing guidance on design direction, materials, and best practices.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">04</span>
+                <h2 class="section-title">Get In Touch</h2>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Let's Create Something Amazing</h3>
+                    <p>Ready to start your project? Get in touch with us today and let's discuss how we can bring your vision to life.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                            <div>
+                                <h4>Address</h4>
+                                <p>123 Design Street, Creative District<br>Cape Town, South Africa</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                            </svg>
+                            <div>
+                                <h4>Phone</h4>
+                                <p>+27 21 123 4567</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                            <div>
+                                <h4>Email</h4>
+                                <p>hello@glhdesign.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3>GLH Design Studio</h3>
+                    <p>Creating spaces that inspire excellence in architecture and design.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#work">Work</a></li>
+                        <li><a href="#services">Services</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Architecture</a></li>
+                        <li><a href="#services">Interior Design</a></li>
+                        <li><a href="#services">Space Planning</a></li>
+                        <li><a href="#services">Consultation</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="LinkedIn">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                                <rect x="2" y="9" width="4" height="12"></rect>
+                                <circle cx="4" cy="4" r="2"></circle>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Facebook">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 GLH Design Studio. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
